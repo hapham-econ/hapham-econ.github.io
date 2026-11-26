@@ -44,6 +44,15 @@ My research interests span environmental and energy economics, urban and transpo
   Forthcoming in <em>Review of Environmental Economics and Policy</em><br>
 </div>
 
+<div style="margin-bottom: 1em;">
+  <strong>
+    <a href="https://authors.elsevier.com/sd/article/S0165-1765(26)00572-0" target="_blank">
+      Vehicle Taxation and Emissions Reduction: Evidence from Indonesia
+    </a>
+  </strong><br>
+  <em>Economics Letters</em><br>
+</div>
+
 ### Working Paper
 <div style="margin-bottom: 1em;">
   <strong>Charging Forward: Policy Options to Electrify Asia’s Two-Wheelers</strong>
@@ -53,10 +62,7 @@ My research interests span environmental and energy economics, urban and transpo
 
 
 
-<div style="margin-bottom: 1em;">
-  <strong>Vehicle Taxation and Emissions Reduction: Evidence from Indonesia’s Low Carbon Emission Vehicle Program</strong><br>
-  Under Review<br>
-</div>
+
 
 ### Book Chapters
 <div style="margin-bottom: 1em;">
