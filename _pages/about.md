@@ -50,7 +50,7 @@ My research interests span environmental and energy economics, urban and transpo
       Vehicle Taxation and Emissions Reduction: Evidence from Indonesia
     </a>
   </strong><br>
-  <em>Economics Letters</em><br>
+  <em>Economics Letters, 2026</em><br>
 </div>
 
 ### Working Paper
