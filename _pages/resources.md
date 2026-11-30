@@ -6,6 +6,13 @@ description: A collection of research notes and resources that I have found part
 nav: true
 nav_order: 3
 ---
+## Research Assistant Position
+I am looking to hire a research assistant for empirical projects in economics. Applicants should have training in economics with programming skills (Python, R, or Stata for cleaning and merging datasets, running regressions, and producing tables and figures.)
+
+This position is best suited to students preparing for a Master’s or PhD in economics. I will work closely with you and provide training in empirical research methods.
+
+If you are interested, please email me (viethap@vnu.edu.vn) a brief description of your economics background, the software you have used, and your expectation from this position.
+
 
 ## Research Methods
 - [Linear Panel Event Studies - NBER SI 2023](https://www.nber.org/conferences/si-2023-methods-lectures-linear-panel-event-studies)
@@ -26,3 +33,4 @@ nav_order: 3
 - [Most Projects Fail... and Other Things I've Learned from Empirical Work – Amy Finkelstein (MIT)](https://www.ahmedgc.com/files/phds/finkelstein_most_projects_fail.pdf)
 - [Impactful Research – Interviews with Leading Researchers](https://impactful-research.github.io/about/)
   - Interviews with scholars on developing research ideas, conducting impactful research, and navigating academic careers.
+
