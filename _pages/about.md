@@ -29,7 +29,7 @@ My research interests span environmental and energy economics, urban and transpo
 
 <p style="display: flex; align-items: center; gap: 10px;">
   You can find my CV here:
-  <a href="https://www.dropbox.com/scl/fi/ufdn7mi2z7eoo9mourqeg/CV_HaPham_June_2026.pdf?rlkey=9uzbnasahyuvs2x1cj5jkicup&st=0mnr73ms&dl=0" 
+  <a href="https://www.dropbox.com/scl/fi/4hk2gfecmcgn3py2ityjt/CV_HaPham_December_2026.pdf?rlkey=xih02452pd0x403uf528qta5j&dl=0" 
      class="btn btn-sm btn-primary" 
      target="_blank" 
      rel="noopener noreferrer">
